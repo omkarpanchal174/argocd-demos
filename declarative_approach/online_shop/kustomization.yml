@@ -4,9 +4,9 @@ kind: Kustomization
 
 # list the manifest files in this directory
 resources:
-  - deployment.yml
-  - service.yml
-  - secret.yml
+  - online_shop_deployment.yml
+  - image-updator-secret.yml
+  - online_shop_svc.yml
 
 # (optional) you can put commonLabels or namespace here if you want
 # commonLabels:
